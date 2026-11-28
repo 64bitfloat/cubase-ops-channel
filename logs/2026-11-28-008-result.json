@@ -1,0 +1,10 @@
+﻿{
+    "job_id":  "2026-11-28-008",
+    "op":  "create",
+    "project_code":  "",
+    "dry_run":  false,
+    "started":  "2026-11-28T22:59:28",
+    "finished":  "2026-11-28T22:59:28",
+    "result":  "rejected",
+    "error":  "invalid_job"
+}
