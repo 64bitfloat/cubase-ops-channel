@@ -1,0 +1,11 @@
+﻿{
+    "job_id":  "2026-11-30-002",
+    "op":  "fork-version",
+    "project_code":  "P-0006",
+    "dry_run":  false,
+    "started":  "2026-11-30T14:05:06",
+    "finished":  "2026-11-30T14:05:14",
+    "result":  "success",
+    "error":  null,
+    "note":  null
+}
