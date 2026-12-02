@@ -1,0 +1,11 @@
+﻿{
+    "job_id":  "2026-12-02-003",
+    "op":  "create",
+    "project_code":  "P-0035",
+    "dry_run":  false,
+    "started":  "2026-12-02T10:15:02",
+    "finished":  "2026-12-02T10:15:02",
+    "result":  "success",
+    "error":  "",
+    "note":  ""
+}
