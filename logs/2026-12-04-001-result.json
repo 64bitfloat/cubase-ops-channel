@@ -1,0 +1,11 @@
+﻿{
+    "job_id":  "2026-12-04-001",
+    "op":  "close-all",
+    "project_code":  "ALL",
+    "dry_run":  false,
+    "started":  "2026-12-04T02:55:03",
+    "finished":  "2026-12-04T02:55:03",
+    "result":  "success",
+    "error":  "",
+    "note":  "closed=P-0035:success"
+}
