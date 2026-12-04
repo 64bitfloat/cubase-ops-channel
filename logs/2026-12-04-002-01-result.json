@@ -1,0 +1,11 @@
+﻿{
+    "job_id":  "2026-12-04-002-01",
+    "op":  "open-day",
+    "project_code":  "P-0035",
+    "dry_run":  false,
+    "started":  "2026-12-04T10:25:02",
+    "finished":  "2026-12-04T10:25:03",
+    "result":  "success",
+    "error":  "",
+    "note":  ""
+}
